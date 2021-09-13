@@ -1,1 +1,1 @@
-# Nautilus Wallet wiki
+Notes and project documentation for the Nautilus Wallet system.
