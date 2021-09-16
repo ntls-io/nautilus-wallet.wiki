@@ -8,6 +8,8 @@
 
 (These dates correspond to [Rust release dates](https://github.com/rust-lang/rust/blob/master/RELEASES.md).)
 
+(`semver` issues: [#249](https://github.com/dtolnay/semver/issues/249), [#250](https://github.com/dtolnay/semver/issues/250))
+
 ## Rust SGX SDK 1.1.4
 
 This should be released soon (2021-Q3?), with a planned toolchain update:
