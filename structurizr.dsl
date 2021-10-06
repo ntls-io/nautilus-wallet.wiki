@@ -11,7 +11,7 @@ workspace "Nautilus Wallet & CBDC Suite" {
 
         enterprise "Nautilus" {
             wallet = softwareSystem "Wallet App" "Allows account holders to access and transact using their wallets." App {
-                client = container "Connector App" "Connects owner to wallet enclave, and " "Ionic Angular" MobileApp
+                client = container "Connector App" "Connects owner to wallet enclave." "Ionic Angular" MobileApp
                 server = container "Enclave Server" "Hosts wallet enclaves, and processes authorised wallet operations." "Rust, SGX"
                 storage = container "Sealed Storage" "Stores enclave-sealed wallet data" "Key–value database" Store
 
@@ -23,7 +23,7 @@ workspace "Nautilus Wallet & CBDC Suite" {
 
                 group "Service workers" {
                     accounts = container "Account creation & recovery worker" "Implements the CBDC account creation and recovery processes and policies." Rust?
-                    monitoring = container "Account monitoring worker" "Monitors" Rust?
+                    monitoring = container "Account monitoring worker" "Monitors ledger for account activity." Rust?
                 # }
                 # group "Supporting service workers" {
                     ledgering = container "CBDC asset worker" "Signs and submits CBDC asset transactions (freezing, clawback)." Rust?
