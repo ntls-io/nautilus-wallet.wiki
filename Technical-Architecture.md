@@ -2,7 +2,7 @@
 
 This document provides an overview of the system's technical architecture and main components:
 
-* [Nautilus Wallet & CBDC Suite - Technical Architecture](https://docs.google.com/document/d/1wKp28W1c0Lmw6NRn6n3r-daz2fn5doNjU3R9ikB8eGA/edit)
+* [Nautilus Wallet & CBDC Suite - Technical Architecture](https://docs.google.com/document/d/1gCRxOZiuo6qXNpZOcoovM_wTNUc_8u-GfyyraEGTaWA/edit)
 
 # C4 diagrams
 
