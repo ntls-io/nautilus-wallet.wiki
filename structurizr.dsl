@@ -44,8 +44,8 @@ workspace "Nautilus Wallet & CBDC Suite" {
         }
 
         group "External services" {
-            messaging_service = softwareSystem "Messaging Service" "Delivers messages to mobile devices. (Twilio, …)" External
-            kyc_service = softwareSystem "KYC Service" "Verifies identities of new account owners for KYC compliance. (Onfido, Smile Identity, …)" External
+            messaging_service = softwareSystem "Messaging Service" "Delivers messages to mobile devices. (Twilio)" External
+            kyc_service = softwareSystem "KYC Service" "Verifies identities of new account owners for KYC compliance. (Onfido)" External
         }
 
         # Relationships: Account Owner
@@ -72,12 +72,50 @@ workspace "Nautilus Wallet & CBDC Suite" {
     }
 
     views {
+        systemLandscape {
+            include *
+            autoLayout
+        }
+
+        container "wallet" {
+            include *
+            autoLayout
+        }
+        container "cbdc_services" {
+            include *
+            autoLayout
+        }
+
         theme default
 
         styles {
-            element External {
-                background #999999
+            # Increase the default text size and contrast
+            # Add Nautilus brand colours
+            element Element {
+                fontSize 32
             }
+            element Person {
+                background #003450
+                fontSize 30
+            }
+            element "Software System" {
+                background #003450
+            }
+            element Container {
+                background #209c95
+            }
+            relationship Relationship {
+                width 350
+                fontSize 32
+                color #444444
+            }
+
+            # Modifier: external systems with gray background
+            element External {
+                background #777777
+            }
+
+            # Additional shapes
             element App {
                 shape WebBrowser
             }
