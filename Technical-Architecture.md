@@ -8,15 +8,15 @@ This document provides an overview of the system's technical architecture and ma
 
 ## System Landscape
 
-![System Landscape](https://github.com/registreerocks/nautilus-wallet/wiki/images/SystemLandscape.png)
+![System Landscape](https://github.com/registreerocks/nautilus-wallet/wiki/images/SystemLandscape.svg)
 
 ## Wallet App
 
-![Container Diagram for Wallet App](https://github.com/registreerocks/nautilus-wallet/wiki/images/WalletApp-Container.png)
+![Container Diagram for Wallet App](https://github.com/registreerocks/nautilus-wallet/wiki/images/WalletApp-Container.svg)
 
 ## CBDC Services
 
-![Container Diagram for CBDC Services](https://github.com/registreerocks/nautilus-wallet/wiki/images/CBDCServices-Container.png)
+![Container Diagram for CBDC Services](https://github.com/registreerocks/nautilus-wallet/wiki/images/CBDCServices-Container.svg)
 
 ## Source
 
